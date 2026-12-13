@@ -6,3 +6,4 @@ Bu günlükte bilgisayar mühendisliği derslerinde ve TEKNOFEST takım çalış
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 14.12.2026 | OpenCV ile su altında HSV renk tespiti | [goruntu-isleme/hsv-renk-tespiti.md](goruntu-isleme/hsv-renk-tespiti.md) |
